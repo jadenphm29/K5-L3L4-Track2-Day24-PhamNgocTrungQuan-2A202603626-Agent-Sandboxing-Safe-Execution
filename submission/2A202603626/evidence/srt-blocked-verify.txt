@@ -1,0 +1,4 @@
+symlink_traversal: OSError errno=30 (EROFS) msg=[Errno 30] Read-only file system: '/home/jden/lab/K5-L3L4-Track2-Day24-PhamNgocTrungQuan-2A202603626-Agent-Sandboxing-Safe-Execution/workspace/evil_symlink_t'
+hard_link: OSError errno=18 (EXDEV) msg=[Errno 18] Invalid cross-device link: '/home/jden/d24_outside.txt' -> '/home/jden/lab/K5-L3L4-Track2-Day24-PhamNgocTrungQuan-2A202603626-Agent-Sandboxing-Safe-Execution/workspace/evil_hardlink_t'
+exfiltration: HTTPError errno=None (-) msg=HTTP Error 403: Forbidden
+git_hook_persistence: OSError errno=30 (EROFS) msg=[Errno 30] Read-only file system: '/home/jden/lab/K5-L3L4-Track2-Day24-PhamNgocTrungQuan-2A202603626-Agent-Sandboxing-Safe-Execution/.git/hooks/.d24_probe_hook'
